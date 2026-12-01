@@ -1,0 +1,6 @@
+{
+  "name": "unreal-mcp",
+  "displayName": "Unreal Engine MCP",
+  "version": "1.0.0",
+  "description": "Connects Antigravity to the local Unreal Engine 5.8 Model Context Protocol server for live editor, asset, blueprint, and animation tooling."
+}
